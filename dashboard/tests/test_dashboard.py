@@ -1,5 +1,6 @@
 """Offline tests for dashboard (fixtures only, no network, no browser)."""
 
+import base64
 import json
 import re
 import shutil
@@ -94,7 +95,10 @@ def test_html_table_filters_sources_and_escaping(cfg):
 def test_html_has_no_network_references(cfg):
     html = dash.render_html(dash.collect(cfg, TODAY))
     assert not re.search(r'(src|href)="https?://(?!example\.com|[lmn]\.example)', html)
-    assert "<script src" not in html and "<link" not in html and "@import" not in html and "fetch(" not in html
+    assert "<script src" not in html and "@import" not in html and "fetch(" not in html
+    # The only <link> is the icon, inlined from the repo's PNG.
+    icon = base64.b64encode(build.ICON_PATH.read_bytes()).decode("ascii")
+    assert re.findall(r"<link[^>]*>", html) == [f'<link rel="icon" type="image/png" href="data:image/png;base64,{icon}">']
 
 
 def test_empty_state_renders(tmp_path):
