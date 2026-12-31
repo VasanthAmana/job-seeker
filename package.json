@@ -10,6 +10,7 @@
   "files": [
     "dist",
     "schemas",
+    "assets/icon/icon-64.png",
     "fixtures/demo"
   ],
   "engines": {

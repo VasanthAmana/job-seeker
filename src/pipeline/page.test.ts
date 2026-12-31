@@ -18,7 +18,7 @@ import { afterEach, beforeEach, describe, expect, it } from "vitest";
 
 import { makeCtx, type TestContext } from "../../test/support/core.js";
 import { importLegacy } from "../legacy/import.js";
-import { collect, computeStats, renderHtml, writePipelinePage } from "./page.js";
+import { collect, computeStats, ICON_PATH, renderHtml, writePipelinePage } from "./page.js";
 
 const TRACKER = fileURLToPath(new URL("../../dashboard/tests/fixtures/tracker_sample.csv", import.meta.url));
 
@@ -110,7 +110,10 @@ describe("pipeline page HTML (dashboard render_html)", () => {
   it("makes no network references", () => {
     const html = renderHtml(collect(ctx));
     expect(html).not.toMatch(/(src|href)="https?:\/\/(?!example\.com|[lmn]\.example)/);
-    for (const banned of ["<script src", "<link", "@import", "fetch("]) expect(html).not.toContain(banned);
+    for (const banned of ["<script src", "@import", "fetch("]) expect(html).not.toContain(banned);
+    // The only <link> is the icon, inlined from the packaged PNG.
+    const icon = readFileSync(ICON_PATH).toString("base64");
+    expect(html.match(/<link[^>]*>/g)).toEqual([`<link rel="icon" type="image/png" href="data:image/png;base64,${icon}">`]);
   });
 
   it("renders an empty state", () => {

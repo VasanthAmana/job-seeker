@@ -103,6 +103,7 @@ job-seeker/
 ├── config.json             # GITIGNORED: your real Gmail accounts, weights, paths, LinkedIn searches
 ├── alert-sources.json      # which senders/domains/subjects count as job alerts
 ├── NOTION_SETUP.md         # connecting the Notion MCP for notion_sync
+├── assets/icon/            # app icon: icon.svg is the source, the PNG sizes are exported from it
 ├── expand/                 # /expand: proposed profile additions from public sources
 │   ├── expand.md           # the Claude Code workflow
 │   └── tools/              # GitHub/Scholar/LinkedIn/press scanners + the CLI

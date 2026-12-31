@@ -88,6 +88,7 @@ describe("AT-1.5 applications and the pipeline page", () => {
     expect(html).toContain("&lt;b&gt;Status typed by hand&lt;/b&gt;");
     expect(html).not.toMatch(/(src|href)="https?:\/\/(?![a-z]+\.example\/)/);
     expect(html).not.toContain("<script src");
-    expect(html).not.toContain("<link");
+    // The only <link> is the inlined icon.
+    expect(html.match(/<link[^>]*>/g)).toEqual([expect.stringMatching(/^<link rel="icon" type="image\/png" href="data:image\/png;base64,[A-Za-z0-9+/=]+">$/)]);
   });
 });

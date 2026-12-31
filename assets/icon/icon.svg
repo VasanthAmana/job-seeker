@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<title>job-seeker</title>
+<defs>
+  <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6a3a7e"/><stop offset="1" stop-color="#2a0f3a"/></linearGradient>
+  <radialGradient id="face" cx="0.4" cy="0.35" r="0.75"><stop offset="0" stop-color="#7d4496"/><stop offset="1" stop-color="#33124a"/></radialGradient>
+  <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbe48c"/><stop offset="0.5" stop-color="#c88c2c"/><stop offset="1" stop-color="#f0c95a"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7dc7a"/><stop offset="0.45" stop-color="#e2ae3c"/><stop offset="0.7" stop-color="#f4d06a"/><stop offset="1" stop-color="#b9802a"/></linearGradient>
+  <linearGradient id="letter" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#f3dca6"/></linearGradient>
+  <radialGradient id="rivet" cx="0.35" cy="0.35" r="0.7"><stop offset="0" stop-color="#fff1b0"/><stop offset="1" stop-color="#b47a22"/></radialGradient>
+  <filter id="tile-shadow"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-opacity="0.45"/></filter>
+  <filter id="mark-shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-opacity="0.5"/></filter>
+</defs>
+
+<!-- Tile and porthole -->
+<rect x="100" y="100" width="824" height="824" rx="185" fill="url(#tile)" filter="url(#tile-shadow)"/>
+<circle cx="512" cy="512" r="380" fill="url(#ring)" stroke="#8a5a16" stroke-width="6"/>
+<circle cx="512" cy="512" r="322" fill="#1a0826" stroke="#e7c25a" stroke-width="4"/>
+<circle cx="512" cy="512" r="300" fill="url(#face)"/>
+<g fill="url(#rivet)" stroke="#7a4f12" stroke-width="2">
+  <circle cx="874" cy="512" r="12"/>
+  <circle cx="856.3" cy="623.9" r="12"/>
+  <circle cx="804.9" cy="724.8" r="12"/>
+  <circle cx="724.8" cy="804.9" r="12"/>
+  <circle cx="623.9" cy="856.3" r="12"/>
+  <circle cx="512" cy="874" r="12"/>
+  <circle cx="400.1" cy="856.3" r="12"/>
+  <circle cx="299.2" cy="804.9" r="12"/>
+  <circle cx="219.1" cy="724.8" r="12"/>
+  <circle cx="167.7" cy="623.9" r="12"/>
+  <circle cx="150" cy="512" r="12"/>
+  <circle cx="167.7" cy="400.1" r="12"/>
+  <circle cx="219.1" cy="299.2" r="12"/>
+  <circle cx="299.2" cy="219.1" r="12"/>
+  <circle cx="400.1" cy="167.7" r="12"/>
+  <circle cx="512" cy="150" r="12"/>
+  <circle cx="623.9" cy="167.7" r="12"/>
+  <circle cx="724.8" cy="219.1" r="12"/>
+  <circle cx="804.9" cy="299.2" r="12"/>
+  <circle cx="856.3" cy="400.1" r="12"/>
+</g>
+<g fill="none" stroke="#e7c25a" stroke-linecap="round" opacity="0.6">
+  <path stroke-width="6" d="M792 512L768 512M754.5 652L733.7 640M652 754.5L640 733.7M512 792L512 768M372 754.5L384 733.7M269.5 652L290.3 640M232 512L256 512M269.5 372L290.3 384M372 269.5L384 290.3M512 232L512 256M652 269.5L640 290.3M754.5 372L733.7 384"/>
+  <path stroke-width="3" d="M790.5 541.3L778.5 540M785.9 570.2L774.1 567.7M778.3 598.5L766.9 594.8M767.8 625.9L756.8 621M738.5 676.6L728.8 669.5M720.1 699.4L711.2 691.3M699.4 720.1L691.3 711.2M676.6 738.5L669.5 728.8M625.9 767.8L621 756.8M598.5 778.3L594.8 766.9M570.2 785.9L567.7 774.1M541.3 790.5L540 778.5M482.7 790.5L484 778.5M453.8 785.9L456.3 774.1M425.5 778.3L429.2 766.9M398.1 767.8L403 756.8M347.4 738.5L354.5 728.8M324.6 720.1L332.7 711.2M303.9 699.4L312.8 691.3M285.5 676.6L295.2 669.5M256.2 625.9L267.2 621M245.7 598.5L257.1 594.8M238.1 570.2L249.9 567.7M233.5 541.3L245.5 540M233.5 482.7L245.5 484M238.1 453.8L249.9 456.3M245.7 425.5L257.1 429.2M256.2 398.1L267.2 403M285.5 347.4L295.2 354.5M303.9 324.6L312.8 332.7M324.6 303.9L332.7 312.8M347.4 285.5L354.5 295.2M398.1 256.2L403 267.2M425.5 245.7L429.2 257.1M453.8 238.1L456.3 249.9M482.7 233.5L484 245.5M541.3 233.5L540 245.5M570.2 238.1L567.7 249.9M598.5 245.7L594.8 257.1M625.9 256.2L621 267.2M676.6 285.5L669.5 295.2M699.4 303.9L691.3 312.8M720.1 324.6L711.2 332.7M738.5 347.4L728.8 354.5M767.8 398.1L756.8 403M778.3 425.5L766.9 429.2M785.9 453.8L774.1 456.3M790.5 482.7L778.5 484"/>
+</g>
+
+<!-- Letter A, the main mark -->
+<path filter="url(#mark-shadow)" fill="url(#letter)" fill-rule="evenodd" stroke="#4a2408" stroke-width="8" stroke-linejoin="round"
+  d="M446 266H554L714 706H602L560 582H440L398 706H286ZM500 384L460 504H540Z"/>
+
+<!-- Briefcase, between the feet -->
+<g filter="url(#mark-shadow)" stroke="#5e390a" stroke-linejoin="round">
+  <path d="M460 626V606Q460 590 476 590H524Q540 590 540 606V626" fill="none" stroke-width="30"/>
+  <path d="M460 628V606Q460 590 476 590H524Q540 590 540 606V628" fill="none" stroke="url(#gold)" stroke-width="15"/>
+  <rect x="396" y="624" width="208" height="134" rx="22" fill="url(#gold)" stroke-width="8"/>
+  <path d="M396 680H604" fill="none" stroke-width="7"/>
+  <rect x="484" y="665" width="32" height="30" rx="6" fill="#fbe9a6" stroke-width="6"/>
+</g>
+
+<!-- Magnifier, at the letter's shoulder -->
+<g filter="url(#mark-shadow)" fill="none">
+  <path d="M712 462L766 516" stroke="#5e390a" stroke-width="54" stroke-linecap="round"/>
+  <path d="M712 462L766 516" stroke="#e2ae3c" stroke-width="38" stroke-linecap="round"/>
+  <circle cx="656" cy="406" r="70" fill="#8a4ea3" fill-opacity="0.45" stroke="#5e390a" stroke-width="42"/>
+  <circle cx="656" cy="406" r="70" stroke="url(#gold)" stroke-width="27"/>
+</g>
+</svg>
